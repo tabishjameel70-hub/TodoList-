@@ -1,0 +1,149 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Aladin&family=DynaPuff:wght@500&family=Kablammo&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Lilita+One&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Momo+Trust+Display&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Pirata+One&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Tilt+Prism&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    width: 100%;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div {
+    background-color: #344e41;
+    height: 200px;
+    width: 550px;
+    border-radius: 60px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    padding-bottom: 30px;
+}
+
+h1 {
+    color: #dad7cd;
+    margin-bottom: 20px;
+    font-family: "Tilt Prism", sans-serif;
+    font-family: initial;
+    font-size: 65px;
+    margin-top: 50px;
+    font-size: 30px;
+}
+
+#container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    height: auto;
+    width: 400px;
+    margin-bottom: 20px;
+}
+
+input {
+    height: 45px;
+    width: 270px;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+    background-color: #a3b18a;
+    border: none;
+    color: #fffcf2;
+    padding: 0 15px;
+}
+
+input::placeholder {
+    color: rgba(255, 252, 242, 0.7);
+}
+
+#inputbtn {
+    height: 45px;
+    width: 70px;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    color: #588157;
+    background-color: #dad7cd;
+    cursor: pointer;
+    border: none;
+}
+
+ul {
+    height: auto;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 0;
+    margin-top: 10px;
+}
+
+ul li {
+    list-style: none;
+    color: #c2c5aa;
+    width: 95%;
+    background-color: #588157;
+    padding: 10px 15px;
+    margin: 5px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 18px;
+}
+
+ul li span {
+    flex-grow: 1;
+    margin-left: 15px;
+    font-size: 25px;
+}
+
+#btn {
+    height: 40px;
+    width: 150px;
+    background-color: #936639;
+    border-radius: 8px;
+    color: #dad7cd;
+    font-size: large;
+    margin-bottom: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+#btn:hover {
+    color: #ffffff;
+    transform: scale(1.05);
+    /* Added subtle hover effect */
+    transition: color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+/* Styling for the checkbox inside the list item */
+ul li input[type="checkbox"] {
+    height: 20px;
+    width: 20px;
+    cursor: pointer;
+    margin-right: 10px;
+    /* Resetting the default input styles */
+    background-color: transparent;
+    border: 2px solid #a4ac86;
+}
+
+/* Styling for the delete button inside each list item */
+ul li button {
+    height: 30px;
+    width: 70px;
+    background-color: #bc4749;
+    /* A distinct delete color */
+    color: #dad7cd;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: small;
+}
